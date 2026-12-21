@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f0f10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LiftLog">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<title>LiftLog</title>
+</head>
+<body>
+<main id="main"></main>
+
+<div id="rest" class="rest" hidden>
+  <div class="restbar"><i id="restBar"></i></div>
+  <span class="muted small">Rest</span><b id="restTime">0:00</b>
+  <button class="btn sm ghost" data-act="restAdj" data-v="-15">−15</button>
+  <button class="btn sm ghost" data-act="restAdj" data-v="15">+15</button>
+  <button class="btn sm" data-act="restSkip">Skip</button>
+</div>
+
+<nav class="tabs">
+  <button class="tab" data-act="tab" data-tab="today"><span>🏋️</span>Today</button>
+  <button class="tab" data-act="tab" data-tab="log"><span>🍽️</span>Log</button>
+  <button class="tab" data-act="tab" data-tab="progress"><span>📈</span>Progress</button>
+  <button class="tab" data-act="tab" data-tab="history"><span>🗓️</span>History</button>
+  <button class="tab" data-act="tab" data-tab="settings"><span>⚙️</span>Settings</button>
+</nav>
+
+<div id="sheet" class="sheet" hidden><div class="sheet-bg" data-act="closeSheet"></div><div class="sheet-body"><div class="grab"></div><div id="sheetBody"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
